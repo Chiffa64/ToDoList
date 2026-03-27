@@ -1,8 +1,5 @@
 import { ToDo } from '../../../models/todo-items'
 import './ToDoListItem.scss'
-import toast, { Toaster } from 'react-hot-toast'
-
-const notify = () => toast.success('Successfully created!')
 
 export const ToDOListItem = (props: { toDoItem: ToDo, updateToDo: Function, deleteToDo: Function }) => {
     return (

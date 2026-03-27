@@ -5,7 +5,10 @@ import classes from './ListItem.module.scss'
 export const ListItem = ({ todo }: { todo: ToDo }) => {
     return (
 
-        <Link className={`${classes.link} ${todo.isDone ? classes.done : classes.notdone}`} to={`/list/${todo.id}`}>{todo.text}</Link>
+        <Link
+            className={`${classes.link} ${todo.isDone ? classes.done : classes.notdone}`}
+            to={`/list/${todo.id}`}>{todo.text}
+        </Link>
 
     )
 }
